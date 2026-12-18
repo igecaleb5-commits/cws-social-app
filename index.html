@@ -96,4 +96,35 @@
     }
   </script>
 </body>
+<section id="register" class="card">
+  <h2>Join CW's</h2>
+  <p>Create your free account</p>
+
+  <form id="registerForm">
+    <input id="fullName" type="text"
+      placeholder="Full Name" required>
+
+    <input id="email" type="email"
+      placeholder="Email Address" required>
+
+    <input id="password" type="password"
+      placeholder="Create Password" required minlength="8">
+
+    <button type="submit">Create Account</button>
+  </form>
+
+  <p id="registerMessage"></p>
+</section>
+
+<script>
+document.getElementById("registerForm")
+.addEventListener("submit", function(event) {
+  event.preventDefault();
+
+  document.getElementById("registerMessage")
+  .textContent = "Welcome to CW's! Account setup is coming soon.";
+
+  this.reset();
+});
+</script>
 </html>
